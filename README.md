@@ -123,6 +123,21 @@ uv run comic.py
 ```
 This will launch the GUI
 
+### Codex and command-line automation
+
+This fork also includes a headless command-line interface for Codex and batch
+automation. It can inspect images, PDFs, and comic archives, run the existing
+translation pipeline, export the result, and write a JSON report.
+
+```bash
+uv run codex_cli.py doctor
+uv run codex_cli.py inspect "chapter.pdf"
+uv run codex_cli.py translate "chapter.pdf" --output "translated.pdf" --source English --target Russian
+```
+
+See [the Codex CLI guide](docs/CODEX_CLI.md) for authentication, options, exit
+codes, and Custom endpoint configuration.
+
 ### Tips
 * If you have a CBR file, you'll need to install Winrar or 7-Zip then add the folder it's installed to (e.g "C:\Program Files\WinRAR" for Windows) to Path. If it's installed but not to Path, you may get the error, 
 ```bash
